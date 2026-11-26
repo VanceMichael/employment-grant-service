@@ -3,24 +3,42 @@
     "id": "actor-1",
     "role": "applicant",
     "organisation": "employer-a",
-    "token": "synthetic-employment-grant-service-applicant"
+    "token": "synthetic-employment-grant-service-applicant",
+    "subjectId": "person-a"
   },
   {
     "id": "actor-2",
     "role": "employer",
     "organisation": "employer-a",
-    "token": "synthetic-employment-grant-service-employer"
+    "token": "synthetic-employment-grant-service-employer",
+    "subjectId": "employer-a"
   },
   {
     "id": "actor-3",
     "role": "reviewer",
     "organisation": "employer-a",
-    "token": "synthetic-employment-grant-service-reviewer"
+    "token": "synthetic-employment-grant-service-reviewer",
+    "subjectId": "employer-a"
   },
   {
     "id": "actor-4",
     "role": "finance",
     "organisation": "employer-a",
-    "token": "synthetic-employment-grant-service-finance"
+    "token": "synthetic-employment-grant-service-finance",
+    "subjectId": "employer-a"
+  },
+  {
+    "id": "applicant-b",
+    "role": "applicant",
+    "subjectId": "person-b",
+    "organisation": "employer-b",
+    "token": "synthetic-q4-applicant-b"
+  },
+  {
+    "id": "employer-b-agent",
+    "role": "employer",
+    "subjectId": "employer-b",
+    "organisation": "employer-b",
+    "token": "synthetic-q4-employer-b-agent"
   }
 ]
