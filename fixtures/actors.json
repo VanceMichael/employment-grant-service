@@ -1,0 +1,26 @@
+[
+  {
+    "id": "actor-1",
+    "role": "applicant",
+    "organisation": "employer-a",
+    "token": "synthetic-employment-grant-service-applicant"
+  },
+  {
+    "id": "actor-2",
+    "role": "employer",
+    "organisation": "employer-a",
+    "token": "synthetic-employment-grant-service-employer"
+  },
+  {
+    "id": "actor-3",
+    "role": "reviewer",
+    "organisation": "employer-a",
+    "token": "synthetic-employment-grant-service-reviewer"
+  },
+  {
+    "id": "actor-4",
+    "role": "finance",
+    "organisation": "employer-a",
+    "token": "synthetic-employment-grant-service-finance"
+  }
+]

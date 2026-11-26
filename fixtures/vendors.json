@@ -1,0 +1,28 @@
+[
+  {
+    "name": "bank",
+    "required": [
+      "transferId",
+      "personId",
+      "amountMinor"
+    ],
+    "example": {
+      "transferId": "pay-sample",
+      "personId": "person-a",
+      "amountMinor": 13250
+    }
+  },
+  {
+    "name": "recovery",
+    "required": [
+      "caseId",
+      "personId",
+      "amountMinor"
+    ],
+    "example": {
+      "caseId": "recover-sample",
+      "personId": "person-a",
+      "amountMinor": 1000
+    }
+  }
+]

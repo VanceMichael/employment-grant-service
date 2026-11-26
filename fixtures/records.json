@@ -1,0 +1,292 @@
+[
+  {
+    "id": "person-a",
+    "kind": "person",
+    "links": [],
+    "name": "合成人员甲"
+  },
+  {
+    "id": "person-b",
+    "kind": "person",
+    "links": [],
+    "name": "合成人员乙"
+  },
+  {
+    "id": "employer-a",
+    "kind": "employer",
+    "links": [],
+    "industry": "manufacturing",
+    "size": "small"
+  },
+  {
+    "id": "employer-b",
+    "kind": "employer",
+    "links": [],
+    "industry": "modern_service",
+    "size": "micro"
+  },
+  {
+    "id": "employer-c",
+    "kind": "employer",
+    "links": [],
+    "industry": "retail",
+    "size": "large"
+  },
+  {
+    "id": "status-a",
+    "kind": "eligibility",
+    "links": [
+      "person-a"
+    ],
+    "category": "graduate_2026",
+    "startsAt": "2026-07-01",
+    "until": "2027-07-01"
+  },
+  {
+    "id": "status-b",
+    "kind": "eligibility",
+    "links": [
+      "person-b"
+    ],
+    "category": "unemployed_6m",
+    "startsAt": "2026-04-01",
+    "until": "2026-12-01"
+  },
+  {
+    "id": "job-a",
+    "kind": "employment",
+    "links": [
+      "person-a",
+      "employer-a"
+    ],
+    "startsAt": "2026-01-01",
+    "until": "2026-08-16"
+  },
+  {
+    "id": "job-b",
+    "kind": "employment",
+    "links": [
+      "person-a",
+      "employer-b"
+    ],
+    "startsAt": "2026-08-16",
+    "until": "2027-12-31"
+  },
+  {
+    "id": "policy",
+    "kind": "policy",
+    "links": [],
+    "applyBy": "2026-12-31T23:59:59+08:00",
+    "payBy": "2027-12-31T23:59:59+08:00",
+    "maxMonths": 12,
+    "ratio": "0.25"
+  },
+  {
+    "id": "fee-1",
+    "kind": "contribution",
+    "links": [
+      "person-a",
+      "employer-a"
+    ],
+    "month": "2026-01",
+    "pensionMinor": 40000,
+    "medicalMinor": 12000,
+    "unemploymentMinor": 1000,
+    "receipt": "soc-1",
+    "revision": 1
+  },
+  {
+    "id": "fee-2",
+    "kind": "contribution",
+    "links": [
+      "person-a",
+      "employer-a"
+    ],
+    "month": "2026-02",
+    "pensionMinor": 40000,
+    "medicalMinor": 12000,
+    "unemploymentMinor": 1000,
+    "receipt": "soc-2",
+    "revision": 1
+  },
+  {
+    "id": "fee-3",
+    "kind": "contribution",
+    "links": [
+      "person-a",
+      "employer-a"
+    ],
+    "month": "2026-03",
+    "pensionMinor": 40000,
+    "medicalMinor": 12000,
+    "unemploymentMinor": 1000,
+    "receipt": "soc-3",
+    "revision": 1
+  },
+  {
+    "id": "fee-4",
+    "kind": "contribution",
+    "links": [
+      "person-a",
+      "employer-a"
+    ],
+    "month": "2026-04",
+    "pensionMinor": 40000,
+    "medicalMinor": 12000,
+    "unemploymentMinor": 1000,
+    "receipt": "soc-4",
+    "revision": 1
+  },
+  {
+    "id": "fee-5",
+    "kind": "contribution",
+    "links": [
+      "person-a",
+      "employer-a"
+    ],
+    "month": "2026-05",
+    "pensionMinor": 40000,
+    "medicalMinor": 12000,
+    "unemploymentMinor": 1000,
+    "receipt": "soc-5",
+    "revision": 1
+  },
+  {
+    "id": "fee-6",
+    "kind": "contribution",
+    "links": [
+      "person-a",
+      "employer-a"
+    ],
+    "month": "2026-06",
+    "pensionMinor": 40000,
+    "medicalMinor": 12000,
+    "unemploymentMinor": 1000,
+    "receipt": "soc-6",
+    "revision": 1
+  },
+  {
+    "id": "fee-7",
+    "kind": "contribution",
+    "links": [
+      "person-a",
+      "employer-a"
+    ],
+    "month": "2026-07",
+    "pensionMinor": 40000,
+    "medicalMinor": 12000,
+    "unemploymentMinor": 1000,
+    "receipt": "soc-7",
+    "revision": 1
+  },
+  {
+    "id": "fee-8",
+    "kind": "contribution",
+    "links": [
+      "person-a",
+      "employer-b"
+    ],
+    "month": "2026-08",
+    "pensionMinor": 40000,
+    "medicalMinor": 12000,
+    "unemploymentMinor": 1000,
+    "receipt": "soc-8",
+    "revision": 1
+  },
+  {
+    "id": "fee-9",
+    "kind": "contribution",
+    "links": [
+      "person-a",
+      "employer-b"
+    ],
+    "month": "2026-09",
+    "pensionMinor": 40000,
+    "medicalMinor": 12000,
+    "unemploymentMinor": 1000,
+    "receipt": "soc-9",
+    "revision": 1
+  },
+  {
+    "id": "fee-10",
+    "kind": "contribution",
+    "links": [
+      "person-a",
+      "employer-b"
+    ],
+    "month": "2026-10",
+    "pensionMinor": 40000,
+    "medicalMinor": 12000,
+    "unemploymentMinor": 1000,
+    "receipt": "soc-10",
+    "revision": 1
+  },
+  {
+    "id": "fee-11",
+    "kind": "contribution",
+    "links": [
+      "person-a",
+      "employer-b"
+    ],
+    "month": "2026-11",
+    "pensionMinor": 40000,
+    "medicalMinor": 12000,
+    "unemploymentMinor": 1000,
+    "receipt": "soc-11",
+    "revision": 1
+  },
+  {
+    "id": "fee-12",
+    "kind": "contribution",
+    "links": [
+      "person-a",
+      "employer-b"
+    ],
+    "month": "2026-12",
+    "pensionMinor": 40000,
+    "medicalMinor": 12000,
+    "unemploymentMinor": 1000,
+    "receipt": "soc-12",
+    "revision": 1
+  },
+  {
+    "id": "fee-8b",
+    "kind": "contribution",
+    "links": [
+      "person-a",
+      "employer-a"
+    ],
+    "month": "2026-08",
+    "pensionMinor": 16000,
+    "medicalMinor": 5000,
+    "unemploymentMinor": 400,
+    "receipt": "soc-8a",
+    "revision": 1
+  },
+  {
+    "id": "correction-8",
+    "kind": "incoming-contribution-correction",
+    "links": [
+      "fee-8"
+    ],
+    "receipt": "soc-8",
+    "revision": 2,
+    "pensionMinor": 25000,
+    "medicalMinor": 7000,
+    "unemploymentMinor": 800
+  },
+  {
+    "id": "missing-b",
+    "kind": "contribution",
+    "links": [
+      "person-b",
+      "employer-b"
+    ],
+    "month": "2026-08",
+    "pensionMinor": 32000,
+    "medicalMinor": null,
+    "unemploymentMinor": 600,
+    "receipt": "soc-b",
+    "revision": 1
+  }
+]
