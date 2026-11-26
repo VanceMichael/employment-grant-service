@@ -288,5 +288,127 @@
     "unemploymentMinor": 600,
     "receipt": "soc-b",
     "revision": 1
+  },
+  {
+    "id": "fee-2027-1",
+    "kind": "contribution",
+    "links": [
+      "person-a",
+      "employer-b"
+    ],
+    "month": "2027-01",
+    "pensionMinor": 40000,
+    "medicalMinor": 12000,
+    "unemploymentMinor": 1000,
+    "receipt": "soc-2027-1",
+    "revision": 1
+  },
+  {
+    "id": "fee-2027-2",
+    "kind": "contribution",
+    "links": [
+      "person-a",
+      "employer-b"
+    ],
+    "month": "2027-02",
+    "pensionMinor": 40000,
+    "medicalMinor": 12000,
+    "unemploymentMinor": 1000,
+    "receipt": "soc-2027-2",
+    "revision": 1
+  },
+  {
+    "id": "fee-2027-3",
+    "kind": "contribution",
+    "links": [
+      "person-a",
+      "employer-b"
+    ],
+    "month": "2027-03",
+    "pensionMinor": 40000,
+    "medicalMinor": 12000,
+    "unemploymentMinor": 1000,
+    "receipt": "soc-2027-3",
+    "revision": 1
+  },
+  {
+    "id": "fee-2027-4",
+    "kind": "contribution",
+    "links": [
+      "person-a",
+      "employer-b"
+    ],
+    "month": "2027-04",
+    "pensionMinor": 40000,
+    "medicalMinor": 12000,
+    "unemploymentMinor": 1000,
+    "receipt": "soc-2027-4",
+    "revision": 1
+  },
+  {
+    "id": "fee-2027-5",
+    "kind": "contribution",
+    "links": [
+      "person-a",
+      "employer-b"
+    ],
+    "month": "2027-05",
+    "pensionMinor": 40000,
+    "medicalMinor": 12000,
+    "unemploymentMinor": 1000,
+    "receipt": "soc-2027-5",
+    "revision": 1
+  },
+  {
+    "id": "fee-2027-6",
+    "kind": "contribution",
+    "links": [
+      "person-a",
+      "employer-b"
+    ],
+    "month": "2027-06",
+    "pensionMinor": 40000,
+    "medicalMinor": 12000,
+    "unemploymentMinor": 1000,
+    "receipt": "soc-2027-6",
+    "revision": 1
+  },
+  {
+    "id": "fee-2027-7",
+    "kind": "contribution",
+    "links": [
+      "person-a",
+      "employer-b"
+    ],
+    "month": "2027-07",
+    "pensionMinor": 40000,
+    "medicalMinor": 12000,
+    "unemploymentMinor": 1000,
+    "receipt": "soc-2027-7",
+    "revision": 1
+  },
+  {
+    "id": "fee-2027-8",
+    "kind": "contribution",
+    "links": [
+      "person-a",
+      "employer-b"
+    ],
+    "month": "2027-08",
+    "pensionMinor": 40000,
+    "medicalMinor": 12000,
+    "unemploymentMinor": 1000,
+    "receipt": "soc-2027-8",
+    "revision": 1
+  },
+  {
+    "id": "application-a",
+    "kind": "application-proposal",
+    "links": [
+      "person-a"
+    ],
+    "receivedAt": "2026-12-10T10:00:00+08:00",
+    "requestedFrom": "2026-07",
+    "requestedUntil": "2027-08"
   }
 ]
